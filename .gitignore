@@ -20,6 +20,7 @@
 *.nar
 *.ear
 *.zip
+!Writerside/resources/*.zip
 *.tar.gz
 *.rar
 
